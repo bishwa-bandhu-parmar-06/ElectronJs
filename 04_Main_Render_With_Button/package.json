@@ -1,0 +1,16 @@
+{
+  "name": "04_main_render_with_button",
+  "version": "1.0.0",
+  "description": "Main Render and open the third window with the help of button which is in the first window or the sencond window",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Bikash Singh",
+  "license": "ISC",
+  "dependencies": {
+    "@electron/remote": "^2.1.3",
+    "electron": "^38.4.0"
+  }
+}

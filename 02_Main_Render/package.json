@@ -1,0 +1,15 @@
+{
+  "name": "02_main_render",
+  "version": "1.0.0",
+  "description": "Main Render",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Bishwa Bandhu Parmar",
+  "license": "ISC",
+  "dependencies": {
+    "electron": "^38.4.0"
+  }
+}

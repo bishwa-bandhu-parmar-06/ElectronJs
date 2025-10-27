@@ -1,0 +1,15 @@
+{
+  "name": "03_main_render_with_two_file",
+  "version": "1.0.0",
+  "description": "Learning Main Render with two file ",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Bikash Parmar",
+  "license": "ISC",
+  "dependencies": {
+    "electron": "^38.4.0"
+  }
+}

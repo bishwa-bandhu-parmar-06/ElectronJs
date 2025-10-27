@@ -1,0 +1,11 @@
+#errorBtn{
+    height: 50px;
+    width: max-content;
+    background-color: red;
+    color: white;
+    text-align: center;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 20px;
+}

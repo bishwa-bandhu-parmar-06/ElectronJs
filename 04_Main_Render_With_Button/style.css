@@ -1,0 +1,16 @@
+#heading {
+    color: gold;
+    background-color: red;
+    width: full;
+    height: max-content;
+    text-align: center;
+}
+
+#newWindowBtn {
+    color: white;
+    background-color: red;
+    width: 100px;
+    height: 50px;
+    border-radius: 10px;
+    cursor: pointer;
+}
