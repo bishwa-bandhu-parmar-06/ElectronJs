@@ -1,0 +1,126 @@
+/* ---------- Global Reset ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* ---------- Body ---------- */
+body {
+  background: linear-gradient(135deg, #f0f4f8, #d9e2ec);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ---------- Main Wrapper ---------- */
+.mainWrapper {
+  background: #ffffff;
+  padding: 40px 50px;
+  width: 420px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.mainWrapper:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* ---------- Heading ---------- */
+.mainWrapper h1 {
+  color: #1e293b;
+  font-size: 28px;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #38bdf8;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* ---------- Form Group ---------- */
+.form-group {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  color: #475569;
+  margin-bottom: 8px;
+}
+
+/* ---------- Input & Textarea ---------- */
+.form-control {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+  font-size: 15px;
+}
+
+.form-control:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.2);
+}
+
+/* ---------- Buttons ---------- */
+button {
+  margin: 10px 8px 0 8px;
+  padding: 10px 18px;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #38bdf8;
+  color: white;
+  transition: all 0.25s ease;
+  box-shadow: 0 3px 10px rgba(56, 189, 248, 0.3);
+}
+
+button:hover {
+  background-color: #0ea5e9;
+  box-shadow: 0 6px 15px rgba(56, 189, 248, 0.4);
+  transform: translateY(-1px);
+}
+
+/* ---------- Secondary Button Styles ---------- */
+#btnRead {
+  background-color: #10b981;
+  box-shadow: 0 3px 10px rgba(16, 185, 129, 0.3);
+}
+
+#btnRead:hover {
+  background-color: #059669;
+  box-shadow: 0 6px 15px rgba(16, 185, 129, 0.4);
+}
+
+#btnDelete {
+  background-color: #ef4444;
+  box-shadow: 0 3px 10px rgba(239, 68, 68, 0.3);
+}
+
+#btnDelete:hover {
+  background-color: #dc2626;
+  box-shadow: 0 6px 15px rgba(239, 68, 68, 0.4);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 480px) {
+  .mainWrapper {
+    width: 90%;
+    padding: 25px;
+  }
+
+  button {
+    width: 100%;
+    margin: 8px 0;
+  }
+}
